@@ -1,0 +1,17 @@
+# Secrets — never commit real credentials
+/.env
+
+# Docker runtime data
+docker/data/
+
+# macOS
+.DS_Store
+
+# JetBrains IDEs (PhpStorm)
+.idea/
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db

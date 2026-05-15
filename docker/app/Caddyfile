@@ -1,0 +1,15 @@
+{
+	# Global options
+	debug
+	auto_https off
+}
+
+:80 {
+	root * /app/public
+
+	# Enable compression
+	encode zstd br gzip
+
+	# FrankenPHP — handles PHP files and static assets
+	php_server
+}
