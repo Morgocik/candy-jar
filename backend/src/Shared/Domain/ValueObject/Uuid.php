@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Shared\Domain\ValueObject;
 
 use App\Shared\Domain\Exception\InvalidUuidException;
+use InvalidArgumentException;
 use Symfony\Component\Uid\UuidV7;
 
 /** @consistent-constructor */
@@ -23,7 +24,7 @@ class Uuid
     {
         try {
             return new static(UuidV7::fromString($rawString)->toRfc4122());
-        } catch (\InvalidArgumentException) {
+        } catch (InvalidArgumentException) {
             throw InvalidUuidException::fromValue($rawString);
         }
     }
