@@ -49,8 +49,9 @@ test: ## Run PHPUnit tests
 cc: ## Clear Symfony cache
 	$(EXEC) php bin/console cache:clear
 
-console: ## Run Symfony console (e.g. make console cmd="about")
+console: ## Run Symfony console (requires cmd="...", e.g. make console cmd="about")
 	$(EXEC) php bin/console $(cmd)
 
-composer: ## Run Composer (e.g. make composer cmd="require foo/bar")
+composer: ## Run Composer (requires cmd="...", e.g. make composer cmd="require foo/bar")
 	$(EXEC) composer $(cmd)
+

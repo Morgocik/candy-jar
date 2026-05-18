@@ -35,6 +35,9 @@ COPY docker/app/Caddyfile /etc/caddy/Caddyfile
 
 # Create a system user to match the host UID, ensuring proper file permissions and a home directory for Bash/Composer cache
 RUN groupadd -g 1000 app && \
-    useradd -u 1000 -g app -m -s /bin/bash app
+    useradd -u 1000 -g app -m -s /bin/bash app && \
+    mkdir -p /home/app/.composer/cache && \
+    chown -R app:app /home/app
+
 
 WORKDIR /app
