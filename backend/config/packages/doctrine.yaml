@@ -14,12 +14,30 @@ doctrine:
             Doctrine\DBAL\Platforms\PostgreSQLPlatform: identity
         auto_mapping: true
         mappings:
-            App:
+            Identity:
                 type: attribute
                 is_bundle: false
-                dir: '%kernel.project_dir%/src/Entity'
-                prefix: 'App\Entity'
-                alias: App
+                dir: '%kernel.project_dir%/src/Identity/Domain'
+                prefix: 'App\Identity\Domain'
+                alias: Identity
+            Household:
+                type: attribute
+                is_bundle: false
+                dir: '%kernel.project_dir%/src/Household/Domain'
+                prefix: 'App\Household\Domain'
+                alias: Household
+            Gaming:
+                type: attribute
+                is_bundle: false
+                dir: '%kernel.project_dir%/src/Gaming/Domain'
+                prefix: 'App\Gaming\Domain'
+                alias: Gaming
+            Display:
+                type: attribute
+                is_bundle: false
+                dir: '%kernel.project_dir%/src/Display/Domain'
+                prefix: 'App\Display\Domain'
+                alias: Display
 
 when@test:
     doctrine:
