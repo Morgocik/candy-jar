@@ -7,6 +7,7 @@ $finder = (new PhpCsFixer\Finder())
     ->exclude(['var', 'vendor'])
     ->notPath([
         'config/bundles.php',
+        'config/reference.php',
     ])
 ;
 
