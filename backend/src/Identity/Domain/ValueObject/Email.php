@@ -6,7 +6,7 @@ namespace App\Identity\Domain\ValueObject;
 
 use App\Identity\Domain\Exception\InvalidEmailException;
 
-readonly class Email
+final readonly class Email
 {
     private function __construct(
         public string $value,

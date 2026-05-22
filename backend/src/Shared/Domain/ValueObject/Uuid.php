@@ -9,10 +9,10 @@ use InvalidArgumentException;
 use Symfony\Component\Uid\UuidV7;
 
 /** @consistent-constructor */
-class Uuid
+readonly class Uuid
 {
     protected function __construct(
-        public private(set) string $value,
+        public string $value,
     ) {}
 
     public static function generate(): static
